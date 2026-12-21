@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.dquezon.com"><img src="https://raw.githubusercontent.com/dqcore/.github/HEAD/profile/dqcore-red-transparent.png" alt="DQ Core" width="300"></a>
+  <a href="https://www.dquezon.com"><img src="https://raw.githubusercontent.com/dquezon/.github/HEAD/profile/dquezon-red-transparent.png" alt="DQuezon" width="300"></a>
 </p>
 
-# About DQ Core
+# About DQuezon
 
-DQ Core is run by [Daryl Quezon](https://github.com/dquezon), a full-stack developer who loves to code and enjoys turning ideas into things people use every day.
+DQuezon is run by [Daryl Quezon](https://github.com/darylquezon), a full-stack developer who loves to code and enjoys turning ideas into things people use every day.
 
 
 ## 📫 Get in touch
